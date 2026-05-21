@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grass-root-dental.pages.dev/sitemap.xml

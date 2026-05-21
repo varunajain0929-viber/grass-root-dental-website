@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0EA5E9" />
+
+  <title>Grass Root Dental, Family Dentist on the Upper East Side, NYC</title>
+  <meta name="description" content="A three-doctor family dental practice on Madison Avenue. Warm, modern, and rooted in trust. New patients welcome, call or request a callback." />
+  <meta name="keywords" content="dentist Upper East Side, family dentist Manhattan, pediatric dentist NYC, cosmetic dentist Madison Avenue, Grass Root Dental, Dr. Sarah Chen" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Grass Root Dental, Family Dentist on the Upper East Side" />
+  <meta property="og:description" content="Family dental care on Madison Avenue, warm, modern, rooted in trust." />
+  <meta property="og:image" content="https://picsum.photos/seed/grass-root-dental-og/1200/630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="canonical" href="https://grass-root-dental.pages.dev" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230EA5E9'%3E%3Cpath d='M12 2C8 2 6 4 6 8c0 3 1 5 2 8 1 2 1 4 4 4s3-2 4-4c1-3 2-5 2-8 0-4-2-6-6-6z'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Lexend', 'system-ui', 'sans-serif'],
+            body: ['"Source Sans 3"', 'system-ui', 'sans-serif']
+          },
+          colors: {
+            brand: { 50:'#F0F9FF', 100:'#E0F2FE', 200:'#BAE6FD', 400:'#38BDF8', 500:'#0EA5E9', 600:'#0284C7', 700:'#0369A1', 900:'#0C4A6E' },
+            accent: { 50:'#F0FDFA', 200:'#99F6E4', 500:'#14B8A6', 600:'#0D9488', 700:'#0F766E' },
+            ink: { 900:'#0F172A', 700:'#334155', 600:'#475569', 500:'#64748B', 400:'#94A3B8', 200:'#E2E8F0', 100:'#F1F5F9', 50:'#F8FAFC' }
+          },
+          boxShadow: {
+            soft: '0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(15,23,42,0.06)',
+            lift: '0 1px 2px rgba(15,23,42,0.05), 0 20px 40px -15px rgba(2,132,199,0.18)'
+          },
+          fontSize: {
+            'display-1': ['clamp(2.5rem, 5vw + 1rem, 4.25rem)', { lineHeight: '1.05', letterSpacing: '-0.025em' }],
+            'display-2': ['clamp(2rem, 3vw + 1rem, 3rem)',     { lineHeight: '1.1',  letterSpacing: '-0.02em'  }]
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', system-ui, sans-serif; color: #0F172A; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, h4 { font-family: 'Lexend', system-ui, sans-serif; }
+    .reveal { opacity: 0; transform: translate3d(0, 16px, 0); transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1), transform 600ms cubic-bezier(0.16, 1, 0.3, 1); will-change: opacity, transform; }
+    .reveal.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+    .grain { position: absolute; inset: 0; pointer-events: none; opacity: 0.04; mix-blend-mode: multiply; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
+    :focus-visible { outline: 2px solid #0D9488; outline-offset: 2px; border-radius: 6px; }
+    [x-cloak] { display: none !important; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Grass Root Dental",
+    "image": "https://picsum.photos/seed/grass-root-dental-og/1200/630",
+    "url": "https://grass-root-dental.pages.dev",
+    "telephone": "+12125550184",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1247 Madison Avenue, Suite 3B",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10128",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}
+    ],
+    "priceRange": "$$",
+    "areaServed": "Upper East Side, Manhattan"
+  }
+  </script>
+</head>
+
+<body x-data="{ menu: false, formStatus: 'idle', formError: '' }" class="bg-white text-ink-900 antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-soft focus:text-brand-700 focus:font-semibold">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-ink-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-18">
+        <a href="#" class="flex items-center gap-2 group" aria-label="Grass Root Dental home">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-brand-500 text-white shadow-soft transition-transform duration-200 group-hover:scale-105">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5c-3.5 0-5 1.5-5 5 0 2.5 1 4 2 6.5 1 2.5 1.5 4.5 3 4.5s2-2 3-4.5c1-2.5 2-4 2-6.5 0-3.5-1.5-5-5-5z" />
+            </svg>
+          </span>
+          <span class="font-display font-semibold tracking-tight text-ink-900 text-lg leading-none">Grass Root Dental</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-600" aria-label="Primary">
+          <a href="#services" class="hover:text-ink-900 transition-colors">Services</a>
+          <a href="#why-us" class="hover:text-ink-900 transition-colors">Why us</a>
+          <a href="#about" class="hover:text-ink-900 transition-colors">Meet Dr. Chen</a>
+          <a href="#reviews" class="hover:text-ink-900 transition-colors">Reviews</a>
+          <a href="#contact" class="hover:text-ink-900 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="tel:+12125550184" class="hidden sm:flex items-center gap-2 text-ink-900 hover:text-brand-600 transition-colors font-semibold">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="tabular-nums">(212) 555-0184</span>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-1.5 bg-accent-600 hover:bg-accent-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-soft transition-all duration-200 active:scale-[0.98]">
+            Book visit
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button @click="menu = !menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-ink-700 hover:bg-ink-100 transition-colors" aria-label="Open menu" :aria-expanded="menu">
+            <svg x-show="!menu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+            <svg x-show="menu" x-cloak class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div x-show="menu" x-cloak x-transition.duration.150ms class="lg:hidden pb-4 border-t border-ink-200/70 -mx-4 px-4 sm:-mx-6 sm:px-6">
+        <nav class="flex flex-col gap-1 pt-3 text-base font-medium text-ink-700" aria-label="Mobile">
+          <a href="#services" @click="menu=false" class="py-2.5">Services</a>
+          <a href="#why-us"   @click="menu=false" class="py-2.5">Why us</a>
+          <a href="#about"    @click="menu=false" class="py-2.5">Meet Dr. Chen</a>
+          <a href="#reviews"  @click="menu=false" class="py-2.5">Reviews</a>
+          <a href="#contact"  @click="menu=false" class="py-2.5">Contact</a>
+          <a href="tel:+12125550184" class="py-2.5 text-brand-600 font-semibold tabular-nums">(212) 555-0184</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-white">
+      <div class="grain"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 lg:pt-20 pb-16 lg:pb-24">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <div class="lg:col-span-7 reveal">
+            <div class="inline-flex items-center gap-2 bg-white/80 ring-1 ring-ink-200 rounded-full pl-1 pr-3 py-1 text-xs font-medium text-ink-700 mb-6 shadow-soft">
+              <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-accent-500 text-white">
+                <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              Now welcoming new patients · $89 exam + X-rays
+            </div>
+
+            <h1 class="text-display-1 font-display font-bold text-ink-900">
+              Family dentistry, <span class="text-brand-600">rooted in care.</span>
+            </h1>
+
+            <p class="mt-5 text-lg lg:text-xl text-ink-600 leading-relaxed max-w-2xl">
+              A three-doctor practice on Madison Avenue. We've been on this corner of the Upper East Side for eleven years, and most of our families have been with us since their kids were in kindergarten.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-accent-600 hover:bg-accent-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lift transition-all duration-200 active:scale-[0.98]">
+                Request appointment
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="tel:+12125550184" class="inline-flex items-center gap-2 bg-white hover:bg-ink-50 text-ink-900 font-semibold px-6 py-3.5 rounded-xl ring-1 ring-ink-200 transition-all duration-200">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call (212) 555-0184
+              </a>
+            </div>
+
+            <p class="mt-5 text-sm text-ink-500">
+              <span class="font-semibold text-ink-700">Open today until 6pm</span> · Most insurance accepted · Hindi & Gujarati spoken
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 reveal">
+            <div class="relative">
+              <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lift ring-1 ring-ink-200">
+                <img src="https://picsum.photos/seed/grass-root-dental-hero/800/1000" alt="A welcoming view of the Grass Root Dental treatment room with natural light from a Madison Avenue window" class="w-full h-full object-cover" loading="eager" fetchpriority="high" width="800" height="1000" />
+              </div>
+              <div class="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-lift ring-1 ring-ink-200 p-4 max-w-[240px]">
+                <div class="flex items-center gap-2 mb-1">
+                  <div class="flex" aria-label="Five out of five stars">
+                    <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                    <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                    <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                    <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                    <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                  </div>
+                  <span class="text-sm font-semibold text-ink-900 tabular-nums">4.9</span>
+                </div>
+                <p class="text-xs text-ink-600 leading-snug">247 Google reviews, "I dreaded the dentist for 20 years, not anymore."</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="bg-white border-y border-ink-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <dl class="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-6">
+          <div class="reveal">
+            <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Practicing since</dt>
+            <dd class="mt-1.5 font-display font-semibold text-ink-900 text-2xl lg:text-3xl tabular-nums">2014</dd>
+            <dd class="text-sm text-ink-600 mt-0.5">11 years on Madison Avenue</dd>
+          </div>
+          <div class="reveal">
+            <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">License</dt>
+            <dd class="mt-1.5 font-display font-semibold text-ink-900 text-2xl lg:text-3xl">NY</dd>
+            <dd class="text-sm text-ink-600 mt-0.5">NY-D047892</dd>
+          </div>
+          <div class="reveal">
+            <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Ownership</dt>
+            <dd class="mt-1.5 font-display font-semibold text-ink-900 text-2xl lg:text-3xl">Independent</dd>
+            <dd class="text-sm text-ink-600 mt-0.5">Doctor-owned, not a chain</dd>
+          </div>
+          <div class="reveal">
+            <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Technology</dt>
+            <dd class="mt-1.5 font-display font-semibold text-ink-900 text-2xl lg:text-3xl">CEREC</dd>
+            <dd class="text-sm text-ink-600 mt-0.5">Same-day crowns, 3D scanning</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- AI CONCIERGE BAND (compact) -->
+    <section id="ai" class="bg-ink-50 py-12 lg:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8 reveal">
+          <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Three ways to reach us</p>
+          <h2 class="text-display-2 font-display font-bold text-ink-900">Skip the phone tag.</h2>
+          <p class="mt-3 text-base text-ink-600 leading-relaxed">Lacy is our AI receptionist. Calm, accurate, 24/7.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+          <article class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-brand-600 to-brand-700 p-6 lg:p-7 text-white shadow-lift reveal flex flex-col" x-data="{ panel: false }">
+            <div class="absolute inset-0 opacity-15 pointer-events-none" style="background: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.4), transparent 60%);"></div>
+            <div class="relative flex-1 flex flex-col">
+              <div class="flex items-start justify-between gap-3 mb-3">
+                <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm ring-1 ring-white/20">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 1 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium pt-2">
+                  <span class="relative flex w-2 h-2">
+                    <span class="animate-ping absolute inline-flex w-full h-full rounded-full bg-accent-300 opacity-70"></span>
+                    <span class="relative inline-flex w-2 h-2 rounded-full bg-accent-400"></span>
+                  </span>
+                  Live
+                </span>
+              </div>
+              <h3 class="font-display font-semibold text-xl lg:text-2xl tracking-tight leading-snug">Talk to Lacy in your browser</h3>
+              <p class="mt-2 text-sm text-brand-100 leading-relaxed flex-1">A real voice call. No phone needed. English, Hindi, or Gujarati.</p>
+
+              <div x-show="!panel" x-transition class="mt-5">
+                <button
+                  type="button"
+                  @click="panel = true"
+                  class="inline-flex items-center gap-1.5 bg-white text-brand-700 hover:bg-brand-50 font-semibold px-4 py-2.5 rounded-lg shadow-soft transition-all duration-200 active:scale-[0.98] text-sm">
+                  Start voice call
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+
+              <div x-show="panel" x-cloak x-transition class="mt-5 bg-white/10 backdrop-blur-sm rounded-xl p-3.5 ring-1 ring-white/15">
+                <p class="text-xs text-brand-100 leading-relaxed">Demo mode. In the live version this opens a browser voice call. For now, call <a href="tel:+12125550184" class="underline decoration-accent-300 font-semibold">(212) 555-0184</a>.</p>
+                <button type="button" @click="panel = false" class="mt-1.5 text-xs text-brand-100/70 hover:text-white underline underline-offset-2">Close</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 lg:p-7 ring-1 ring-ink-200 shadow-soft reveal flex flex-col">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-accent-50 text-accent-700 ring-1 ring-accent-200">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-xl lg:text-2xl tracking-tight leading-snug text-ink-900">Message on WhatsApp</h3>
+            <p class="mt-2 text-sm text-ink-600 leading-relaxed flex-1">Prefer texting? Send a quick note. Reply usually within minutes during open hours.</p>
+            <a href="https://wa.me/12125550184?text=Hi%20Grass%20Root%20Dental%2C%20I%27d%20like%20to%20ask%20about..." target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-1.5 text-accent-700 hover:text-accent-600 font-semibold transition-colors text-sm">
+              Open WhatsApp
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="rounded-2xl bg-white p-6 lg:p-7 ring-1 ring-ink-200 shadow-soft reveal flex flex-col">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-200">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-xl lg:text-2xl tracking-tight leading-snug text-ink-900">Email us anything</h3>
+            <p class="mt-2 text-sm text-ink-600 leading-relaxed flex-1">Long question? Insurance details? Send it. Reply within a business day.</p>
+            <a href="mailto:hello@grassrootdental.example" class="mt-5 inline-flex items-center gap-1.5 text-brand-700 hover:text-brand-600 font-semibold transition-colors text-sm break-all">
+              hello@grassrootdental.example
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 reveal">
+          <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Services</p>
+          <h2 class="text-display-2 font-display font-bold text-ink-900">Everything your family's smile needs, in one practice.</h2>
+          <p class="mt-3 text-lg text-ink-600 leading-relaxed">Three doctors. One small Madison Avenue practice. Everything from your kids' first checkup to advanced cosmetic and implant care, without the corporate-chain feel.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Cleanings & Exams</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Twice-a-year visits that keep small problems small. About 60 minutes, with digital X-rays.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/><circle cx="12" cy="12" r="10"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Fillings</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Tooth-colored composite fillings, usually in a single 45-minute visit.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l4-7h12l4 7-10 10z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Same-Day Crowns</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">CEREC technology means you walk out fixed, no two-week wait for a lab.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Veneers</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Dr. Hill's specialty, natural-looking porcelain veneers for a confident smile.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Teeth Whitening</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">In-office whitening that takes one visit, or take-home trays for gradual results.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 12h16M4 16h16"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Invisalign</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Clear aligners that move teeth gently, a popular option for adults and teens.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Dental Implants</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Permanent tooth replacement that looks, feels, and functions like a natural tooth.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Root Canals</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Save the tooth, ease the pain. We use modern techniques and gentle sedation.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Pediatric Dentistry</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Dr. Patel sees kids from their first tooth onward. Hindi & Gujarati spoken.</p>
+          </article>
+
+          <article class="group bg-white rounded-2xl p-5 lg:p-6 ring-1 ring-ink-200 hover:ring-brand-200 hover:shadow-lift transition-all duration-300 reveal">
+            <span class="inline-flex w-10 h-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100 group-hover:bg-brand-500 group-hover:text-white group-hover:ring-brand-500 transition-colors duration-300">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-base lg:text-lg leading-snug">Emergency Care</h3>
+            <p class="mt-1.5 text-sm text-ink-600 leading-snug">Pain, swelling, knocked-out tooth, call and we'll fit you in same-day when possible.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="why-us" class="bg-ink-50 py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Why patients pick us</p>
+          <h2 class="text-display-2 font-display font-bold text-ink-900">Modern dentistry that doesn't feel modern. It feels personal.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+
+          <div class="reveal">
+            <span class="inline-flex w-11 h-11 items-center justify-center rounded-xl bg-white ring-1 ring-ink-200 text-accent-600 shadow-soft">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-lg">Three doctors, one practice</h3>
+            <p class="mt-1.5 text-ink-600 leading-relaxed">Cleanings, cosmetics, pediatric, three sub-specialties under one roof. No bouncing between offices.</p>
+          </div>
+
+          <div class="reveal">
+            <span class="inline-flex w-11 h-11 items-center justify-center rounded-xl bg-white ring-1 ring-ink-200 text-accent-600 shadow-soft">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="13" r="3"/><circle cx="17" cy="13" r="3"/><path d="M2 22c1-3 4-5 7-5M22 22c-1-3-4-5-7-5"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-lg">Kids run TO our office</h3>
+            <p class="mt-1.5 text-ink-600 leading-relaxed">Dr. Patel speaks English, Hindi, and Gujarati, and has a way with anxious kids that frankly amazes us too.</p>
+          </div>
+
+          <div class="reveal">
+            <span class="inline-flex w-11 h-11 items-center justify-center rounded-xl bg-white ring-1 ring-ink-200 text-accent-600 shadow-soft">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-lg">Same-day crowns</h3>
+            <p class="mt-1.5 text-ink-600 leading-relaxed">CEREC means you don't wear a temporary for two weeks and come back. You walk out fixed.</p>
+          </div>
+
+          <div class="reveal">
+            <span class="inline-flex w-11 h-11 items-center justify-center rounded-xl bg-white ring-1 ring-ink-200 text-accent-600 shadow-soft">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <h3 class="mt-4 font-display font-semibold text-ink-900 text-lg">AI + real humans</h3>
+            <p class="mt-1.5 text-ink-600 leading-relaxed">Lacy our AI answers 24/7. Linda and Marisol pick up the phone between 9 and 6. Use whichever feels right.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+          <div class="lg:col-span-5 order-2 lg:order-1 reveal">
+            <div class="relative">
+              <div class="aspect-[4/5] rounded-3xl overflow-hidden ring-1 ring-ink-200 shadow-lift">
+                <img src="https://picsum.photos/seed/dr-chen-grass-root/600/800" alt="Portrait of Dr. Sarah Chen, founder of Grass Root Dental" class="w-full h-full object-cover" loading="lazy" width="600" height="800" />
+              </div>
+              <div class="absolute -top-4 -right-4 bg-white rounded-2xl shadow-lift ring-1 ring-ink-200 px-4 py-3">
+                <p class="text-xs text-ink-500 leading-none">Founder & Dentist</p>
+                <p class="font-display font-semibold text-ink-900 leading-tight mt-1">Dr. Sarah Chen</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 order-1 lg:order-2 reveal">
+            <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Meet your dentist</p>
+            <h2 class="text-display-2 font-display font-bold text-ink-900">Hi, I'm Dr. Chen. I started Grass Root Dental because I wanted family dentistry to feel like a neighbor's living room.</h2>
+            <div class="mt-5 space-y-4 text-lg text-ink-600 leading-relaxed">
+              <p>I grew up on the Upper East Side and earned my DDS at the University of Pennsylvania. For eleven years now, we've built this practice patient by patient, most of our families have been with us since their kids were in kindergarten.</p>
+              <p>Our small team includes Dr. Marcus Hill (cosmetic and restorative work: veneers, crowns, whitening) and Dr. Priya Patel (pediatric, fluent in Hindi and Gujarati). Between the three of us, we handle the full range of family dental needs without sending you out to other offices.</p>
+            </div>
+
+            <dl class="mt-8 grid grid-cols-2 gap-x-6 gap-y-4">
+              <div>
+                <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Education</dt>
+                <dd class="mt-0.5 font-medium text-ink-900">U. of Pennsylvania, DDS</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Member of</dt>
+                <dd class="mt-0.5 font-medium text-ink-900">ADA, NY State Dental Assn</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Languages</dt>
+                <dd class="mt-0.5 font-medium text-ink-900">English, Hindi, Gujarati</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Focus</dt>
+                <dd class="mt-0.5 font-medium text-ink-900">Anxiety-aware family care</dd>
+              </div>
+            </dl>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews" class="bg-ink-50 py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 reveal">
+          <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Patient stories</p>
+          <h2 class="text-display-2 font-display font-bold text-ink-900">247 families. 4.9 stars. Every visit.</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-5">
+
+          <figure class="lg:col-span-2 bg-white rounded-3xl p-8 lg:p-10 ring-1 ring-ink-200 shadow-soft reveal flex flex-col">
+            <div class="flex gap-1 mb-5" aria-label="Five out of five stars">
+              <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <blockquote class="font-display text-2xl lg:text-3xl text-ink-900 leading-snug">
+              "I dreaded the dentist for twenty years. After my first visit with Dr. Chen, I rescheduled my next cleaning before I even left the building. She doesn't talk down to you, she makes you feel like you're in good hands."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <img src="https://picsum.photos/seed/margaret-s-grd/200/200" alt="" class="w-11 h-11 rounded-full object-cover ring-2 ring-white shadow-soft" loading="lazy" width="44" height="44" />
+              <div>
+                <p class="font-semibold text-ink-900">Margaret S.</p>
+                <p class="text-sm text-ink-500">Patient since 2019 · Upper East Side</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <div class="flex flex-col gap-5">
+            <figure class="bg-white rounded-3xl p-6 ring-1 ring-ink-200 shadow-soft reveal flex-1 flex flex-col">
+              <div class="flex gap-0.5 mb-3" aria-label="Five out of five stars">
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              </div>
+              <blockquote class="text-ink-700 leading-relaxed flex-1">"Took my four-year-old to Dr. Patel and she came out wanting to come back. That's never happened with any other dentist."</blockquote>
+              <figcaption class="mt-4 text-sm">
+                <span class="font-semibold text-ink-900">David P.</span>
+                <span class="text-ink-500"> · Family patient, Lenox Hill</span>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-white rounded-3xl p-6 ring-1 ring-ink-200 shadow-soft reveal flex-1 flex flex-col">
+              <div class="flex gap-0.5 mb-3" aria-label="Five out of five stars">
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+                <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              </div>
+              <blockquote class="text-ink-700 leading-relaxed flex-1">"They sorted out my insurance, called me the day before to confirm, and texted me afterward. Best run dental office I've ever been to."</blockquote>
+              <figcaption class="mt-4 text-sm">
+                <span class="font-semibold text-ink-900">Aisha R.</span>
+                <span class="text-ink-500"> · New patient, East Harlem</span>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INSURANCE -->
+    <section class="bg-white py-14 border-y border-ink-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 reveal">
+            <h2 class="font-display font-semibold text-2xl lg:text-3xl text-ink-900">No insurance? No problem.</h2>
+            <p class="mt-3 text-ink-600 leading-relaxed">We accept most major dental insurance plans and verify benefits before your first visit. We also offer an in-house membership plan, $349 a year covers cleanings, exams, and X-rays.</p>
+            <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-accent-700 hover:text-accent-600 font-semibold transition-colors">
+              Ask us about your plan
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="lg:col-span-7 reveal">
+            <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" aria-label="Insurance providers accepted">
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">Delta Dental</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">BlueCross BlueShield</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">Cigna</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">Aetna</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">MetLife</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">Guardian</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">United Concordia</li>
+              <li class="bg-ink-50 rounded-xl px-3 py-3 text-sm font-medium text-ink-700 text-center ring-1 ring-ink-200">CareCredit</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="bg-gradient-to-b from-white to-brand-50 py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+          <div class="lg:col-span-5 reveal">
+            <p class="text-sm font-semibold text-accent-700 uppercase tracking-wider mb-2">Get in touch</p>
+            <h2 class="text-display-2 font-display font-bold text-ink-900">Tell us a little about you. We'll call you back within minutes.</h2>
+            <p class="mt-4 text-lg text-ink-600 leading-relaxed">Fill out the form and we'll get back to you within a few business hours. If you'd rather not wait, call us, or tick "call me back now" and Lacy will dial you within ~30 seconds.</p>
+
+            <dl class="mt-8 space-y-5">
+              <div class="flex items-start gap-3">
+                <span class="inline-flex w-9 h-9 items-center justify-center rounded-lg bg-white ring-1 ring-ink-200 text-brand-600 shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Call us</dt>
+                  <dd><a href="tel:+12125550184" class="font-semibold text-ink-900 hover:text-brand-600 transition-colors tabular-nums">(212) 555-0184</a></dd>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="inline-flex w-9 h-9 items-center justify-center rounded-lg bg-white ring-1 ring-ink-200 text-brand-600 shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Visit</dt>
+                  <dd class="font-semibold text-ink-900">1247 Madison Avenue, Suite 3B</dd>
+                  <dd class="text-ink-600">New York, NY 10128</dd>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="inline-flex w-9 h-9 items-center justify-center rounded-lg bg-white ring-1 ring-ink-200 text-brand-600 shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                <div>
+                  <dt class="text-xs font-medium text-ink-500 uppercase tracking-wider">Hours</dt>
+                  <dd class="font-medium text-ink-900">
+                    Mon–Fri 9am–6pm<br />
+                    Saturday 9am–2pm<br />
+                    Sunday closed
+                  </dd>
+                </div>
+              </div>
+            </dl>
+          </div>
+
+          <form
+            class="lg:col-span-7 bg-white rounded-3xl p-6 lg:p-10 ring-1 ring-ink-200 shadow-lift reveal"
+            x-on:submit.prevent="
+              formStatus = 'sending'; formError='';
+              try {
+                const data = Object.fromEntries(new FormData($event.target));
+                const r = await fetch('https://n8n.srv1007429.hstgr.cloud/webhook/grass-root-dental/website-lead', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(data) });
+                if (!r.ok) throw new Error('Bad response: ' + r.status);
+                formStatus = 'sent'; $event.target.reset();
+              } catch(e) { formStatus = 'error'; formError = 'Something went wrong. Please call us at (212) 555-0184.'; }
+            "
+            novalidate
+          >
+            <fieldset :disabled="formStatus === 'sending' || formStatus === 'sent'" class="space-y-5">
+              <legend class="sr-only">Request appointment form</legend>
+              <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-2">
+                  <label for="f-name" class="text-sm font-medium text-ink-700">Your name</label>
+                  <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="First and last name" class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors" />
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label for="f-phone" class="text-sm font-medium text-ink-700">Phone number</label>
+                  <input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="(212) 555-0100" class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors tabular-nums" />
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="f-email" class="text-sm font-medium text-ink-700">Email <span class="text-ink-400 font-normal">(optional)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors" />
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="flex flex-col gap-2">
+                  <label for="f-service" class="text-sm font-medium text-ink-700">What can we help with?</label>
+                  <select id="f-service" name="service_interest" class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors appearance-none">
+                    <option value="">Choose one</option>
+                    <option>New patient visit</option>
+                    <option>Cleaning & exam</option>
+                    <option>Crown or filling</option>
+                    <option>Whitening or Invisalign</option>
+                    <option>Dental implant consult</option>
+                    <option>Pediatric (Dr. Patel)</option>
+                    <option>Emergency / pain</option>
+                    <option>Something else</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label for="f-when" class="text-sm font-medium text-ink-700">Preferred day</label>
+                  <select id="f-when" name="preferred_day" class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors appearance-none">
+                    <option value="">No preference</option>
+                    <option>This week</option>
+                    <option>Next week</option>
+                    <option>Within the month</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="f-notes" class="text-sm font-medium text-ink-700">Anything else? <span class="text-ink-400 font-normal">(optional)</span></label>
+                <textarea id="f-notes" name="notes" rows="3" placeholder="Insurance, anxiety, kid-friendly questions, anything at all." class="w-full bg-white border border-ink-200 rounded-xl px-4 py-3 text-ink-900 placeholder:text-ink-400 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 transition-colors resize-y"></textarea>
+              </div>
+
+              <label class="flex items-start gap-3 cursor-pointer">
+                <input name="want_callback" type="checkbox" value="true" class="mt-1 w-4 h-4 rounded border-ink-300 text-accent-600 focus:ring-accent-500" />
+                <span class="text-sm text-ink-700 leading-snug"><span class="font-semibold text-ink-900">Call me back now.</span> Lacy our AI receptionist will dial you within ~30 seconds to confirm details. By checking this, you agree to receive a call to the number above.</span>
+              </label>
+
+              <div class="pt-2">
+                <button type="submit" class="inline-flex items-center justify-center gap-2 bg-accent-600 hover:bg-accent-700 text-white font-semibold w-full sm:w-auto px-7 py-3.5 rounded-xl shadow-lift transition-all duration-200 active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed">
+                  <span x-show="formStatus === 'idle'">Send request</span>
+                  <span x-show="formStatus === 'sending'" x-cloak>Sending…</span>
+                  <span x-show="formStatus === 'sent'"    x-cloak>Sent, we'll be in touch</span>
+                  <svg x-show="formStatus !== 'sent'" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                  <svg x-show="formStatus === 'sent'" x-cloak class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                </button>
+                <p x-show="formStatus === 'error'" x-cloak class="mt-3 text-sm text-rose-600" x-text="formError"></p>
+              </div>
+            </fieldset>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-ink-900 text-ink-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+
+        <div class="lg:col-span-5">
+          <a href="#" class="flex items-center gap-2 mb-4">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-brand-500 text-white">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-3.5 0-5 1.5-5 5 0 2.5 1 4 2 6.5 1 2.5 1.5 4.5 3 4.5s2-2 3-4.5c1-2.5 2-4 2-6.5 0-3.5-1.5-5-5-5z" /></svg>
+            </span>
+            <span class="font-display font-semibold text-white text-lg tracking-tight">Grass Root Dental</span>
+          </a>
+          <p class="text-ink-400 leading-relaxed max-w-md">A small three-doctor family dental practice on the Upper East Side. Independent, doctor-owned, and built around the relationships we've made one patient at a time.</p>
+          <p class="text-xs text-ink-500 mt-4">License NY-D047892 · NY State Dental Board</p>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="font-display font-semibold text-white text-sm uppercase tracking-wider mb-4">Visit</h3>
+          <address class="not-italic text-ink-400 leading-relaxed">
+            1247 Madison Avenue, Suite 3B<br />
+            New York, NY 10128<br />
+            <a href="tel:+12125550184" class="text-white hover:text-brand-200 transition-colors tabular-nums">(212) 555-0184</a><br />
+            <a href="mailto:hello@grassrootdental.example" class="text-ink-300 hover:text-white transition-colors">hello@grassrootdental.example</a>
+          </address>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-semibold text-white text-sm uppercase tracking-wider mb-4">Hours</h3>
+          <p class="text-ink-400 leading-relaxed">
+            Mon–Fri 9am–6pm<br />
+            Saturday 9am–2pm<br />
+            Sunday closed
+          </p>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-semibold text-white text-sm uppercase tracking-wider mb-4">Quick links</h3>
+          <ul class="space-y-2 text-ink-400">
+            <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="#why-us"   class="hover:text-white transition-colors">Why us</a></li>
+            <li><a href="#about"    class="hover:text-white transition-colors">Meet Dr. Chen</a></li>
+            <li><a href="#reviews"  class="hover:text-white transition-colors">Reviews</a></li>
+            <li><a href="#contact"  class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-ink-700/50 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-ink-500">
+        <p>© <span x-data x-text="new Date().getFullYear()"></span> Grass Root Dental. All rights reserved.</p>
+        <p>Independent. Doctor-owned. Patient-first.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Voiceflow webchat embed placeholder, paste real snippet here when webchat-deployer-agent runs -->
+  <!-- <script>...Voiceflow widget loader...</script> -->
+
+  <!-- Scroll reveal (GPU-only, vanilla IntersectionObserver) -->
+  <script>
+    (function () {
+      if (typeof IntersectionObserver === 'undefined') {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (e.isIntersecting) {
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        }
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    })();
+  </script>
+
+</body>
+</html>
